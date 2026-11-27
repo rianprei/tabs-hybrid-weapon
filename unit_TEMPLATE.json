@@ -1,0 +1,110 @@
+{
+    "m_name": "Boxer Ice Punch",
+    "m_icon": "",
+    "m_id": {
+        "m_modID": -2,
+        "m_ID": 0
+    },
+    "m_unitBase": {
+        "m_modID": -1,
+        "m_ID": 0
+    },
+    "m_holdingWithTwoHands": false,
+    "m_rightWeapon": {
+        "m_modID": -1,
+        "m_ID": 0
+    },
+    "m_rightWeaponData": {
+        "m_positionOffset": { "x": 0.0, "y": 0.0, "z": 0.0 },
+        "m_scale": { "x": 1.0, "y": 1.0, "z": 1.0 },
+        "m_equip": 0,
+        "m_colors": [ 0, -1, -1, -1, -1 ],
+        "m_isTeamColor": [ true, false, false, false, false ]
+    },
+    "m_leftWeapon": {
+        "m_modID": -1,
+        "m_ID": 0
+    },
+    "m_leftWeaponData": {
+        "m_positionOffset": { "x": 0.0, "y": 0.0, "z": 0.0 },
+        "m_scale": { "x": 1.0, "y": 1.0, "z": 1.0 },
+        "m_equip": 0,
+        "m_colors": [ 0, -1, -1, -1, -1 ],
+        "m_isTeamColor": [ true, false, false, false, false ]
+    },
+    "m_combatMoves": [],
+    "m_hasRider": false,
+    "m_rider": {
+        "m_modID": -1,
+        "m_ID": 0
+    },
+    "m_faction": {
+        "m_modID": 0,
+        "m_ID": 0
+    },
+    "m_health": 100.0,
+    "m_movementSpeedMuiltiplier": 1.0,
+    "m_animationMultiplier": 1.0,
+    "m_stepMultiplier": 1.0,
+    "m_armLimitMultiplier": 1.0,
+    "m_targetingPriorityMultiplier": 0.0,
+    "m_weaponSeparation": 0.5,
+    "m_attackDistanceCurve": {
+        "serializedVersion": 2,
+        "m_Curve": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+        },
+        "m_PreInfinity": 2,
+        "m_PostInfinity": 2,
+        "m_RotationOrder": 4
+    },
+    "m_massMultiplier": 1.0,
+    "m_sizeMultiplier": 1.0,
+    "m_fistRef": {
+        "m_modID": 0,
+        "m_ID": 0
+    },
+    "m_props": [],
+    "m_propData": [],
+    "m_turningData": {
+        "m_modID": -1,
+        "m_ID": 0
+    },
+    "m_turnSpeed": 100.0,
+    "m_turnSpeedCurve": {
+        "serializedVersion": 2,
+        "m_Curve": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+        },
+        "m_PreInfinity": 2,
+        "m_PostInfinity": 2,
+        "m_RotationOrder": 4
+    },
+    "m_movementTypes": [],
+    "m_targetingType": "Landfall.TABS.AI.Components.Tags.EnemyLeastWeightTargeting, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "customCost": 0,
+    "useCustomCost": false,
+    "unitDescription": "Boxer's Glove visual and punch, Ice Giant Punch explosion on hit",
+    "voiceBundle": {
+        "m_modID": -1,
+        "m_ID": 0
+    },
+    "voicePitch": 1.0,
+    "voiceVolume": 1.0,
+    "rightProjectile": {
+        "m_modID": -1,
+        "m_ID": 0
+    },
+    "leftProjectile": {
+        "m_modID": -1,
+        "m_ID": 0
+    },
+    "attackSpeedMultiplier": 1.0,
+    "damageMultiplier": 1.0
+}
