@@ -13,7 +13,9 @@ Trabalho preparado para o ChatGPT Web extrair os IDs reais do bundle do TABS mob
 - `find_ids.py` / `find_ids.out` — tentativa com UnityPy (derruba por memória no aparelho).
 
 ## Bundle binário
-O zip completo com `bundles/` (datapack.unity3d 1,2 GB, data.unity3d, resources.resource) e `dump/` (dump.cs, script.json) está no **Release** deste repo: `tabs_hybrid.zip`.
+O zip completo com `bundles/` (datapack.unity3d 1,2 GB, data.unity3d, resources.resource) e `dump/` (dump.cs, script.json) está no **Release** deste repo: [tabs_hybrid.zip](https://github.com/rianprei/tabs-hybrid-weapon/releases/download/v1.0/tabs_hybrid.zip) (1,4 GB).
+
+Download direto via `gh release download v1.0 --repo rianprei/tabs-hybrid-weapon`.
 
 ## Estado
 Nada aplicado no jogo. JS final `e76d7d15...`, save `ef380586...`, 7 unidades e 2 facções intactas.
